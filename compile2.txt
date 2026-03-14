@@ -1,0 +1,630 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< com.qrevent:qr-event-checkin-backend >----------------
+[INFO] Building qr-event-checkin-backend 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ qr-event-checkin-backend ---
+[INFO] Deleting C:\Users\mudho\Downloads\Qr-Event\backend\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ qr-event-checkin-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ qr-event-checkin-backend ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 31 source files with javac [debug release 17] to target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/dto/ResponseDTOs.java:[101,41] cannot find symbol
+  symbol:   method fromUser(com.qrevent.model.User)
+  location: class com.qrevent.dto.ResponseDTOs.UserResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[22,8] com.qrevent.service.impl.EventServiceImpl is not abstract and does not override abstract method getEventStats(java.lang.Long,java.lang.String) in com.qrevent.service.EventService
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[140,31] getEventStats(java.lang.Long,java.lang.String) in com.qrevent.service.impl.EventServiceImpl cannot implement getEventStats(java.lang.Long,java.lang.String) in com.qrevent.service.EventService
+  return type com.qrevent.dto.ResponseDTOs.EventStatsResponse is not compatible with com.qrevent.dto.ResponseDTOs.EventResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[57,29] cannot find symbol
+  symbol:   method fromEvent(com.qrevent.model.Event)
+  location: class com.qrevent.dto.ResponseDTOs.EventResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[82,29] cannot find symbol
+  symbol:   method fromEvent(com.qrevent.model.Event)
+  location: class com.qrevent.dto.ResponseDTOs.EventResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[105,29] cannot find symbol
+  symbol:   method fromEvent(com.qrevent.model.Event)
+  location: class com.qrevent.dto.ResponseDTOs.EventResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[112,22] invalid method reference
+  cannot find symbol
+    symbol:   method fromEvent()
+    location: class com.qrevent.dto.ResponseDTOs.EventResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[119,22] invalid method reference
+  cannot find symbol
+    symbol:   method fromEvent()
+    location: class com.qrevent.dto.ResponseDTOs.EventResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[129,22] invalid method reference
+  cannot find symbol
+    symbol:   method fromEvent()
+    location: class com.qrevent.dto.ResponseDTOs.EventResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[136,22] invalid method reference
+  cannot find symbol
+    symbol:   method fromEvent()
+    location: class com.qrevent.dto.ResponseDTOs.EventResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[139,5] method does not override or implement a method from a supertype
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/RegistrationServiceImpl.java:[64,49] cannot find symbol
+  symbol:   method builder()
+  location: class com.qrevent.model.Registration
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/AuthController.java:[40,34] cannot find symbol
+  symbol:   method success(java.lang.String,com.qrevent.dto.ResponseDTOs.AuthResponse)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/AuthController.java:[50,28] cannot find symbol
+  symbol:   method success(java.lang.String,com.qrevent.dto.ResponseDTOs.AuthResponse)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/AuthController.java:[63,38] cannot find symbol
+  symbol:   method error(java.lang.String)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/AuthController.java:[69,28] cannot find symbol
+  symbol:   method success(java.lang.String,com.qrevent.dto.ResponseDTOs.AuthResponse)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/AuthController.java:[81,28] cannot find symbol
+  symbol:   method success(java.lang.String,com.qrevent.dto.ResponseDTOs.UserResponse)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/AuthController.java:[96,38] cannot find symbol
+  symbol:   method error(java.lang.String)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/AuthController.java:[103,38] cannot find symbol
+  symbol:   method error(java.lang.String)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/AuthController.java:[114,28] cannot find symbol
+  symbol:   method success(java.lang.String,<nulltype>)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/EventController.java:[44,34] cannot find symbol
+  symbol:   method success(java.lang.String,com.qrevent.dto.ResponseDTOs.EventResponse)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/EventController.java:[57,28] cannot find symbol
+  symbol:   method success(java.lang.String,com.qrevent.dto.ResponseDTOs.EventResponse)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/EventController.java:[69,28] cannot find symbol
+  symbol:   method success(java.lang.String,<nulltype>)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/EventController.java:[80,28] cannot find symbol
+  symbol:   method success(java.lang.String,com.qrevent.dto.ResponseDTOs.EventResponse)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/EventController.java:[101,28] cannot find symbol
+  symbol:   method success(java.lang.String,org.springframework.data.domain.Page<com.qrevent.dto.ResponseDTOs.EventResponse>)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/EventController.java:[117,28] cannot find symbol
+  symbol:   method success(java.lang.String,org.springframework.data.domain.Page<com.qrevent.dto.ResponseDTOs.EventResponse>)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/EventController.java:[137,28] cannot find symbol
+  symbol:   method success(java.lang.String,org.springframework.data.domain.Page<com.qrevent.dto.ResponseDTOs.EventResponse>)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/EventController.java:[153,28] cannot find symbol
+  symbol:   method success(java.lang.String,org.springframework.data.domain.Page<com.qrevent.dto.ResponseDTOs.EventResponse>)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/EventController.java:[163,43] incompatible types: com.qrevent.dto.ResponseDTOs.EventResponse cannot be converted to com.qrevent.dto.ResponseDTOs.EventStatsResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/EventController.java:[166,28] cannot find symbol
+  symbol:   method success(java.lang.String,com.qrevent.dto.ResponseDTOs.EventStatsResponse)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/EventController.java:[178,28] cannot find symbol
+  symbol:   method success(java.lang.String,<nulltype>)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/exception/GlobalExceptionHandler.java:[40,34] cannot find symbol
+  symbol:   method error(java.lang.String)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/exception/GlobalExceptionHandler.java:[60,17] cannot infer type arguments for com.qrevent.dto.ResponseDTOs.ApiResponse<>
+  reason: cannot infer type-variable(s) T
+    (actual and formal argument lists differ in length)
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/exception/GlobalExceptionHandler.java:[70,34] cannot find symbol
+  symbol:   method error(java.lang.String)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/exception/GlobalExceptionHandler.java:[78,34] cannot find symbol
+  symbol:   method error(java.lang.String)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/exception/GlobalExceptionHandler.java:[86,34] cannot find symbol
+  symbol:   method error(java.lang.String)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/exception/GlobalExceptionHandler.java:[96,34] cannot find symbol
+  symbol:   method error(java.lang.String)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/exception/GlobalExceptionHandler.java:[106,34] cannot find symbol
+  symbol:   method error(java.lang.String)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/exception/GlobalExceptionHandler.java:[116,34] cannot find symbol
+  symbol:   method error(java.lang.String)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/exception/GlobalExceptionHandler.java:[127,34] cannot find symbol
+  symbol:   method error(java.lang.String)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[66,21] cannot find symbol
+  symbol:   method setSuccess(boolean)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[67,21] cannot find symbol
+  symbol:   method setMessage(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[73,21] cannot find symbol
+  symbol:   method setSuccess(boolean)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[74,21] cannot find symbol
+  symbol:   method setMessage(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[75,21] cannot find symbol
+  symbol:   method setAttendeeName(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[76,21] cannot find symbol
+  symbol:   method setEventTitle(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[83,21] cannot find symbol
+  symbol:   method setSuccess(boolean)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[84,21] cannot find symbol
+  symbol:   method setMessage(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[85,21] cannot find symbol
+  symbol:   method setAttendeeName(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[86,21] cannot find symbol
+  symbol:   method setAttendeeEmail(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[87,21] cannot find symbol
+  symbol:   method setEventTitle(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[88,21] cannot find symbol
+  symbol:   method setCheckedInAt(java.time.LocalDateTime)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[89,21] cannot find symbol
+  symbol:   method setRegistrationId(java.lang.Long)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[94,17] cannot find symbol
+  symbol:   method setSuccess(boolean)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[95,17] cannot find symbol
+  symbol:   method setMessage(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[96,17] cannot find symbol
+  symbol:   method setAttendeeName(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[97,17] cannot find symbol
+  symbol:   method setAttendeeEmail(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[98,17] cannot find symbol
+  symbol:   method setEventTitle(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[99,17] cannot find symbol
+  symbol:   method setRegistrationId(java.lang.Long)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[161,21] cannot find symbol
+  symbol:   method setSuccess(boolean)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[162,21] cannot find symbol
+  symbol:   method setMessage(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[163,21] cannot find symbol
+  symbol:   method setAttendeeName(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[164,21] cannot find symbol
+  symbol:   method setEventTitle(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[171,21] cannot find symbol
+  symbol:   method setSuccess(boolean)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[172,21] cannot find symbol
+  symbol:   method setMessage(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[173,21] cannot find symbol
+  symbol:   method setAttendeeName(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[174,21] cannot find symbol
+  symbol:   method setAttendeeEmail(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[175,21] cannot find symbol
+  symbol:   method setEventTitle(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[176,21] cannot find symbol
+  symbol:   method setCheckedInAt(java.time.LocalDateTime)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[177,21] cannot find symbol
+  symbol:   method setRegistrationId(java.lang.Long)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[184,21] cannot find symbol
+  symbol:   method setSuccess(boolean)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[185,21] cannot find symbol
+  symbol:   method setMessage(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[186,21] cannot find symbol
+  symbol:   method setAttendeeName(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[187,21] cannot find symbol
+  symbol:   method setEventTitle(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[205,17] cannot find symbol
+  symbol:   method setSuccess(boolean)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[206,17] cannot find symbol
+  symbol:   method setMessage(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[208,17] cannot find symbol
+  symbol:   method setAttendeeName(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[209,17] cannot find symbol
+  symbol:   method setAttendeeEmail(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[210,17] cannot find symbol
+  symbol:   method setEventTitle(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[211,17] cannot find symbol
+  symbol:   method setCheckedInAt(java.time.LocalDateTime)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[212,17] cannot find symbol
+  symbol:   method setRegistrationId(java.lang.Long)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/AuthServiceImpl.java:[98,17] cannot find symbol
+  symbol:   method setAccessToken(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.AuthResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/AuthServiceImpl.java:[99,17] cannot find symbol
+  symbol:   method setRefreshToken(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.AuthResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/AuthServiceImpl.java:[100,38] cannot find symbol
+  symbol:   method fromUser(com.qrevent.model.User)
+  location: class com.qrevent.dto.ResponseDTOs.UserResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/AuthServiceImpl.java:[134,17] cannot find symbol
+  symbol:   method setAccessToken(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.AuthResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/AuthServiceImpl.java:[135,17] cannot find symbol
+  symbol:   method setRefreshToken(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.AuthResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/AuthServiceImpl.java:[136,38] cannot find symbol
+  symbol:   method fromUser(com.qrevent.model.User)
+  location: class com.qrevent.dto.ResponseDTOs.UserResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/AuthServiceImpl.java:[162,17] cannot find symbol
+  symbol:   method setAccessToken(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.AuthResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/AuthServiceImpl.java:[163,17] cannot find symbol
+  symbol:   method setRefreshToken(java.lang.String)
+  location: variable response of type com.qrevent.dto.ResponseDTOs.AuthResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/AuthServiceImpl.java:[164,38] cannot find symbol
+  symbol:   method fromUser(com.qrevent.model.User)
+  location: class com.qrevent.dto.ResponseDTOs.UserResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/AuthServiceImpl.java:[176,28] cannot find symbol
+  symbol:   method fromUser(com.qrevent.model.User)
+  location: class com.qrevent.dto.ResponseDTOs.UserResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/RegistrationController.java:[42,34] cannot find symbol
+  symbol:   method success(java.lang.String,com.qrevent.dto.ResponseDTOs.RegistrationResponse)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/RegistrationController.java:[53,28] cannot find symbol
+  symbol:   method success(java.lang.String,<nulltype>)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/RegistrationController.java:[66,28] cannot find symbol
+  symbol:   method success(java.lang.String,com.qrevent.dto.ResponseDTOs.RegistrationResponse)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/RegistrationController.java:[78,28] cannot find symbol
+  symbol:   method success(java.lang.String,java.util.List<com.qrevent.dto.ResponseDTOs.RegistrationResponse>)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/RegistrationController.java:[114,28] cannot find symbol
+  symbol:   method success(java.lang.String,org.springframework.data.domain.Page<com.qrevent.dto.ResponseDTOs.RegistrationResponse>)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/RegistrationController.java:[127,28] cannot find symbol
+  symbol:   method success(java.lang.String,boolean)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/CheckInController.java:[43,25] cannot find symbol
+  symbol:   method isSuccess()
+  location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/CheckInController.java:[46,28] cannot find symbol
+  symbol:   method success(java.lang.String,com.qrevent.dto.ResponseDTOs.CheckInResponse)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/CheckInController.java:[61,28] cannot find symbol
+  symbol:   method success(java.lang.String,com.qrevent.dto.ResponseDTOs.CheckInResponse)
+  location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[INFO] 100 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.092 s
+[INFO] Finished at: 2026-03-14T10:45:41+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project qr-event-checkin-backend: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/dto/ResponseDTOs.java:[101,41] cannot find symbol
+[ERROR]   symbol:   method fromUser(com.qrevent.model.User)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.UserResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[22,8] com.qrevent.service.impl.EventServiceImpl is not abstract and does not override abstract method getEventStats(java.lang.Long,java.lang.String) in com.qrevent.service.EventService
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[140,31] getEventStats(java.lang.Long,java.lang.String) in com.qrevent.service.impl.EventServiceImpl cannot implement getEventStats(java.lang.Long,java.lang.String) in com.qrevent.service.EventService
+[ERROR]   return type com.qrevent.dto.ResponseDTOs.EventStatsResponse is not compatible with com.qrevent.dto.ResponseDTOs.EventResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[57,29] cannot find symbol
+[ERROR]   symbol:   method fromEvent(com.qrevent.model.Event)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.EventResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[82,29] cannot find symbol
+[ERROR]   symbol:   method fromEvent(com.qrevent.model.Event)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.EventResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[105,29] cannot find symbol
+[ERROR]   symbol:   method fromEvent(com.qrevent.model.Event)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.EventResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[112,22] invalid method reference
+[ERROR]   cannot find symbol
+[ERROR]     symbol:   method fromEvent()
+[ERROR]     location: class com.qrevent.dto.ResponseDTOs.EventResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[119,22] invalid method reference
+[ERROR]   cannot find symbol
+[ERROR]     symbol:   method fromEvent()
+[ERROR]     location: class com.qrevent.dto.ResponseDTOs.EventResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[129,22] invalid method reference
+[ERROR]   cannot find symbol
+[ERROR]     symbol:   method fromEvent()
+[ERROR]     location: class com.qrevent.dto.ResponseDTOs.EventResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[136,22] invalid method reference
+[ERROR]   cannot find symbol
+[ERROR]     symbol:   method fromEvent()
+[ERROR]     location: class com.qrevent.dto.ResponseDTOs.EventResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[139,5] method does not override or implement a method from a supertype
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/RegistrationServiceImpl.java:[64,49] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.qrevent.model.Registration
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/AuthController.java:[40,34] cannot find symbol
+[ERROR]   symbol:   method success(java.lang.String,com.qrevent.dto.ResponseDTOs.AuthResponse)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/AuthController.java:[50,28] cannot find symbol
+[ERROR]   symbol:   method success(java.lang.String,com.qrevent.dto.ResponseDTOs.AuthResponse)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/AuthController.java:[63,38] cannot find symbol
+[ERROR]   symbol:   method error(java.lang.String)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/AuthController.java:[69,28] cannot find symbol
+[ERROR]   symbol:   method success(java.lang.String,com.qrevent.dto.ResponseDTOs.AuthResponse)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/AuthController.java:[81,28] cannot find symbol
+[ERROR]   symbol:   method success(java.lang.String,com.qrevent.dto.ResponseDTOs.UserResponse)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/AuthController.java:[96,38] cannot find symbol
+[ERROR]   symbol:   method error(java.lang.String)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/AuthController.java:[103,38] cannot find symbol
+[ERROR]   symbol:   method error(java.lang.String)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/AuthController.java:[114,28] cannot find symbol
+[ERROR]   symbol:   method success(java.lang.String,<nulltype>)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/EventController.java:[44,34] cannot find symbol
+[ERROR]   symbol:   method success(java.lang.String,com.qrevent.dto.ResponseDTOs.EventResponse)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/EventController.java:[57,28] cannot find symbol
+[ERROR]   symbol:   method success(java.lang.String,com.qrevent.dto.ResponseDTOs.EventResponse)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/EventController.java:[69,28] cannot find symbol
+[ERROR]   symbol:   method success(java.lang.String,<nulltype>)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/EventController.java:[80,28] cannot find symbol
+[ERROR]   symbol:   method success(java.lang.String,com.qrevent.dto.ResponseDTOs.EventResponse)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/EventController.java:[101,28] cannot find symbol
+[ERROR]   symbol:   method success(java.lang.String,org.springframework.data.domain.Page<com.qrevent.dto.ResponseDTOs.EventResponse>)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/EventController.java:[117,28] cannot find symbol
+[ERROR]   symbol:   method success(java.lang.String,org.springframework.data.domain.Page<com.qrevent.dto.ResponseDTOs.EventResponse>)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/EventController.java:[137,28] cannot find symbol
+[ERROR]   symbol:   method success(java.lang.String,org.springframework.data.domain.Page<com.qrevent.dto.ResponseDTOs.EventResponse>)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/EventController.java:[153,28] cannot find symbol
+[ERROR]   symbol:   method success(java.lang.String,org.springframework.data.domain.Page<com.qrevent.dto.ResponseDTOs.EventResponse>)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/EventController.java:[163,43] incompatible types: com.qrevent.dto.ResponseDTOs.EventResponse cannot be converted to com.qrevent.dto.ResponseDTOs.EventStatsResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/EventController.java:[166,28] cannot find symbol
+[ERROR]   symbol:   method success(java.lang.String,com.qrevent.dto.ResponseDTOs.EventStatsResponse)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/EventController.java:[178,28] cannot find symbol
+[ERROR]   symbol:   method success(java.lang.String,<nulltype>)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/exception/GlobalExceptionHandler.java:[40,34] cannot find symbol
+[ERROR]   symbol:   method error(java.lang.String)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/exception/GlobalExceptionHandler.java:[60,17] cannot infer type arguments for com.qrevent.dto.ResponseDTOs.ApiResponse<>
+[ERROR]   reason: cannot infer type-variable(s) T
+[ERROR]     (actual and formal argument lists differ in length)
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/exception/GlobalExceptionHandler.java:[70,34] cannot find symbol
+[ERROR]   symbol:   method error(java.lang.String)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/exception/GlobalExceptionHandler.java:[78,34] cannot find symbol
+[ERROR]   symbol:   method error(java.lang.String)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/exception/GlobalExceptionHandler.java:[86,34] cannot find symbol
+[ERROR]   symbol:   method error(java.lang.String)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/exception/GlobalExceptionHandler.java:[96,34] cannot find symbol
+[ERROR]   symbol:   method error(java.lang.String)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/exception/GlobalExceptionHandler.java:[106,34] cannot find symbol
+[ERROR]   symbol:   method error(java.lang.String)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/exception/GlobalExceptionHandler.java:[116,34] cannot find symbol
+[ERROR]   symbol:   method error(java.lang.String)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/exception/GlobalExceptionHandler.java:[127,34] cannot find symbol
+[ERROR]   symbol:   method error(java.lang.String)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[66,21] cannot find symbol
+[ERROR]   symbol:   method setSuccess(boolean)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[67,21] cannot find symbol
+[ERROR]   symbol:   method setMessage(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[73,21] cannot find symbol
+[ERROR]   symbol:   method setSuccess(boolean)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[74,21] cannot find symbol
+[ERROR]   symbol:   method setMessage(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[75,21] cannot find symbol
+[ERROR]   symbol:   method setAttendeeName(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[76,21] cannot find symbol
+[ERROR]   symbol:   method setEventTitle(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[83,21] cannot find symbol
+[ERROR]   symbol:   method setSuccess(boolean)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[84,21] cannot find symbol
+[ERROR]   symbol:   method setMessage(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[85,21] cannot find symbol
+[ERROR]   symbol:   method setAttendeeName(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[86,21] cannot find symbol
+[ERROR]   symbol:   method setAttendeeEmail(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[87,21] cannot find symbol
+[ERROR]   symbol:   method setEventTitle(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[88,21] cannot find symbol
+[ERROR]   symbol:   method setCheckedInAt(java.time.LocalDateTime)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[89,21] cannot find symbol
+[ERROR]   symbol:   method setRegistrationId(java.lang.Long)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[94,17] cannot find symbol
+[ERROR]   symbol:   method setSuccess(boolean)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[95,17] cannot find symbol
+[ERROR]   symbol:   method setMessage(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[96,17] cannot find symbol
+[ERROR]   symbol:   method setAttendeeName(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[97,17] cannot find symbol
+[ERROR]   symbol:   method setAttendeeEmail(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[98,17] cannot find symbol
+[ERROR]   symbol:   method setEventTitle(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[99,17] cannot find symbol
+[ERROR]   symbol:   method setRegistrationId(java.lang.Long)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[161,21] cannot find symbol
+[ERROR]   symbol:   method setSuccess(boolean)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[162,21] cannot find symbol
+[ERROR]   symbol:   method setMessage(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[163,21] cannot find symbol
+[ERROR]   symbol:   method setAttendeeName(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[164,21] cannot find symbol
+[ERROR]   symbol:   method setEventTitle(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[171,21] cannot find symbol
+[ERROR]   symbol:   method setSuccess(boolean)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[172,21] cannot find symbol
+[ERROR]   symbol:   method setMessage(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[173,21] cannot find symbol
+[ERROR]   symbol:   method setAttendeeName(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[174,21] cannot find symbol
+[ERROR]   symbol:   method setAttendeeEmail(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[175,21] cannot find symbol
+[ERROR]   symbol:   method setEventTitle(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[176,21] cannot find symbol
+[ERROR]   symbol:   method setCheckedInAt(java.time.LocalDateTime)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[177,21] cannot find symbol
+[ERROR]   symbol:   method setRegistrationId(java.lang.Long)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[184,21] cannot find symbol
+[ERROR]   symbol:   method setSuccess(boolean)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[185,21] cannot find symbol
+[ERROR]   symbol:   method setMessage(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[186,21] cannot find symbol
+[ERROR]   symbol:   method setAttendeeName(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[187,21] cannot find symbol
+[ERROR]   symbol:   method setEventTitle(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[205,17] cannot find symbol
+[ERROR]   symbol:   method setSuccess(boolean)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[206,17] cannot find symbol
+[ERROR]   symbol:   method setMessage(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[208,17] cannot find symbol
+[ERROR]   symbol:   method setAttendeeName(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[209,17] cannot find symbol
+[ERROR]   symbol:   method setAttendeeEmail(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[210,17] cannot find symbol
+[ERROR]   symbol:   method setEventTitle(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[211,17] cannot find symbol
+[ERROR]   symbol:   method setCheckedInAt(java.time.LocalDateTime)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/CheckInServiceImpl.java:[212,17] cannot find symbol
+[ERROR]   symbol:   method setRegistrationId(java.lang.Long)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/AuthServiceImpl.java:[98,17] cannot find symbol
+[ERROR]   symbol:   method setAccessToken(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.AuthResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/AuthServiceImpl.java:[99,17] cannot find symbol
+[ERROR]   symbol:   method setRefreshToken(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.AuthResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/AuthServiceImpl.java:[100,38] cannot find symbol
+[ERROR]   symbol:   method fromUser(com.qrevent.model.User)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.UserResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/AuthServiceImpl.java:[134,17] cannot find symbol
+[ERROR]   symbol:   method setAccessToken(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.AuthResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/AuthServiceImpl.java:[135,17] cannot find symbol
+[ERROR]   symbol:   method setRefreshToken(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.AuthResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/AuthServiceImpl.java:[136,38] cannot find symbol
+[ERROR]   symbol:   method fromUser(com.qrevent.model.User)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.UserResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/AuthServiceImpl.java:[162,17] cannot find symbol
+[ERROR]   symbol:   method setAccessToken(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.AuthResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/AuthServiceImpl.java:[163,17] cannot find symbol
+[ERROR]   symbol:   method setRefreshToken(java.lang.String)
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.AuthResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/AuthServiceImpl.java:[164,38] cannot find symbol
+[ERROR]   symbol:   method fromUser(com.qrevent.model.User)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.UserResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/AuthServiceImpl.java:[176,28] cannot find symbol
+[ERROR]   symbol:   method fromUser(com.qrevent.model.User)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.UserResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/RegistrationController.java:[42,34] cannot find symbol
+[ERROR]   symbol:   method success(java.lang.String,com.qrevent.dto.ResponseDTOs.RegistrationResponse)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/RegistrationController.java:[53,28] cannot find symbol
+[ERROR]   symbol:   method success(java.lang.String,<nulltype>)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/RegistrationController.java:[66,28] cannot find symbol
+[ERROR]   symbol:   method success(java.lang.String,com.qrevent.dto.ResponseDTOs.RegistrationResponse)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/RegistrationController.java:[78,28] cannot find symbol
+[ERROR]   symbol:   method success(java.lang.String,java.util.List<com.qrevent.dto.ResponseDTOs.RegistrationResponse>)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/RegistrationController.java:[114,28] cannot find symbol
+[ERROR]   symbol:   method success(java.lang.String,org.springframework.data.domain.Page<com.qrevent.dto.ResponseDTOs.RegistrationResponse>)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/RegistrationController.java:[127,28] cannot find symbol
+[ERROR]   symbol:   method success(java.lang.String,boolean)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/CheckInController.java:[43,25] cannot find symbol
+[ERROR]   symbol:   method isSuccess()
+[ERROR]   location: variable response of type com.qrevent.dto.ResponseDTOs.CheckInResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/CheckInController.java:[46,28] cannot find symbol
+[ERROR]   symbol:   method success(java.lang.String,com.qrevent.dto.ResponseDTOs.CheckInResponse)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/CheckInController.java:[61,28] cannot find symbol
+[ERROR]   symbol:   method success(java.lang.String,com.qrevent.dto.ResponseDTOs.CheckInResponse)
+[ERROR]   location: class com.qrevent.dto.ResponseDTOs.ApiResponse
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

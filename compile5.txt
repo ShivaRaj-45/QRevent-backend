@@ -1,0 +1,46 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< com.qrevent:qr-event-checkin-backend >----------------
+[INFO] Building qr-event-checkin-backend 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ qr-event-checkin-backend ---
+[INFO] Deleting C:\Users\mudho\Downloads\Qr-Event\backend\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ qr-event-checkin-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ qr-event-checkin-backend ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 31 source files with javac [debug release 17] to target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[22,8] com.qrevent.service.impl.EventServiceImpl is not abstract and does not override abstract method getEventStats(java.lang.Long,java.lang.String) in com.qrevent.service.EventService
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[140,31] getEventStats(java.lang.Long,java.lang.String) in com.qrevent.service.impl.EventServiceImpl cannot implement getEventStats(java.lang.Long,java.lang.String) in com.qrevent.service.EventService
+  return type com.qrevent.dto.ResponseDTOs.EventStatsResponse is not compatible with com.qrevent.dto.ResponseDTOs.EventResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[139,5] method does not override or implement a method from a supertype
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/EventController.java:[163,43] incompatible types: com.qrevent.dto.ResponseDTOs.EventResponse cannot be converted to com.qrevent.dto.ResponseDTOs.EventStatsResponse
+[INFO] 4 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.753 s
+[INFO] Finished at: 2026-03-14T10:47:27+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project qr-event-checkin-backend: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[22,8] com.qrevent.service.impl.EventServiceImpl is not abstract and does not override abstract method getEventStats(java.lang.Long,java.lang.String) in com.qrevent.service.EventService
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[140,31] getEventStats(java.lang.Long,java.lang.String) in com.qrevent.service.impl.EventServiceImpl cannot implement getEventStats(java.lang.Long,java.lang.String) in com.qrevent.service.EventService
+[ERROR]   return type com.qrevent.dto.ResponseDTOs.EventStatsResponse is not compatible with com.qrevent.dto.ResponseDTOs.EventResponse
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/service/impl/EventServiceImpl.java:[139,5] method does not override or implement a method from a supertype
+[ERROR] /C:/Users/mudho/Downloads/Qr-Event/backend/src/main/java/com/qrevent/controller/EventController.java:[163,43] incompatible types: com.qrevent.dto.ResponseDTOs.EventResponse cannot be converted to com.qrevent.dto.ResponseDTOs.EventStatsResponse
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
